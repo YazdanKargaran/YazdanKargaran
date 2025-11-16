@@ -1,0 +1,15 @@
+body {
+  font-family: system-ui;
+  background: Silver;
+  color: Black;
+  text-align: center;
+}
+h1{
+  color: green
+}
+h2{
+  color: Red
+}
+ul {
+  text-align: left;
+}
